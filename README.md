@@ -1,0 +1,2 @@
+# CurveCast-A-Multi-Agent-System-for-Predicting-the-Weekly-India-Box-Office-Curve-of-Franchise-Films
+CurveCast is a multi-agent AI system designed to predict the weekly box office collections of Indian franchise films for up to six weeks. It analyses YouTube comments, IMDb reviews and audience sentiment in Hindi, Hinglish and English to understand audience reactions and generate data-driven box office forecasts with prediction ranges.
